@@ -1072,7 +1072,7 @@ public class EcoFeed extends ReferencePushPullFeeder {
     public JPanel getPropertySheetPanel(){return pages.configuration(sheet);}
    })
    .toArray(PropertySheet[]::new);
-  String[] titles={"Push-Pull Motion","Vision","Штифт","Тести","Контроль","Вакуум"};
+  String[] titles={"Push-Pull Motion","Vision","Штифт","Тести","Контроль","Вакуум","Довідка"};
   PropertySheet[] all=Arrays.copyOf(inherited,inherited.length+titles.length);
   for(int i=0;i<titles.length;i++){
    final int index=i;

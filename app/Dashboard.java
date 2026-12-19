@@ -126,7 +126,7 @@ class Dashboard extends JPanel {
      JPanel header=new JPanel(new BorderLayout());header.add(version,BorderLayout.WEST);header.add(note,BorderLayout.CENTER);
      s.add(header,BorderLayout.NORTH);s.add(dock,BorderLayout.SOUTH);
     }
-    else{
+    else if(i!=6){
      JPanel bottom=new JPanel(new BorderLayout(0,3)),messages=new JPanel(new BorderLayout(0,2));
      JTextArea hint=new JTextArea(),log=new JTextArea();
      hint.setDocument(description.getDocument());hint.setEditable(false);hint.setLineWrap(true);hint.setWrapStyleWord(true);
@@ -763,6 +763,7 @@ class Dashboard extends JPanel {
   button(stats,"Стан",this::diagnose);
   button(stats,"Зняти STOP",this::clearStop);
   tabs.addTab("Вакуум",new JScrollPane(new VacuumPanel(this)));
+  tabs.addTab("Довідка",HelpView.panel());
   dock=new JPanel(new BorderLayout(0,3));add(dock,BorderLayout.SOUTH);
   description.setEditable(false);description.setLineWrap(true);description.setWrapStyleWord(true);description.setFocusable(false);
   description.setBackground(new Color(230,243,246));description.setForeground(new Color(21,57,68));description.setMargin(new Insets(4,8,4,8));
