@@ -1,0 +1,6 @@
+build/
+OpenPnP/
+app/runtime/
+openpnp-path.txt
+*.log
+__pycache__/
